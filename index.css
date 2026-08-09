@@ -1,0 +1,155 @@
+body {
+    font-family: 'Manrope', sans-serif;
+    background-color:hsl(210, 46%, 95%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+.card {
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    max-width: 730px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.image {
+  width: 40%;
+  flex-shrink: 0;  
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  border-radius: 10px 0 0 10px;
+}
+
+.other {
+    font-size: 13px;
+    padding: 30px;
+    color: hsl(214, 17%, 51%);
+
+}
+
+.other h2 {
+  font-size: 1.25rem;
+  color: hsl(217, 19%, 35%);
+  font-weight: 700;           
+  margin-bottom: 0.75rem;     
+}
+
+.other p {
+  line-height: 1.6;          
+  margin-bottom: 1.5rem;   
+}
+
+.author-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.author-text {
+  display: flex;
+  flex-direction: column
+}
+
+.author-info img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+
+
+.author-text span {
+  font-weight: 700;
+  color: hsl(217, 19%, 35%);   
+}
+
+.author-text time {
+  color: hsl(212, 23%, 69%);   
+}
+
+.author-info button {
+  margin-left: auto;
+  border: none;
+  background: hsl(210, 46%, 95%);  
+  border-radius: 50%;               
+  width: 32px;
+  height: 32px;
+  cursor: pointer; 
+}
+
+.author-info button img {
+  width: 15px;
+  height: 15px;
+}
+
+footer {
+  position: relative;
+}
+
+.share-menu {
+  display: none;
+  position: absolute;     
+  bottom: 100%;         
+  right: -100px;
+  background: hsl(217, 19%, 35%);
+  color: white;
+  padding : 15px 50px;
+  border-radius: 10px;
+  gap: 15px;
+  align-items: center;
+}
+
+.share-menu::after {
+  content: '';
+  position: absolute;
+  top: 100%;                
+  right: 105px;              
+  border: 8px solid transparent;
+  border-top-color: hsl(217, 19%, 35%);   
+  border-bottom: none;
+}
+
+.share-menu img {
+  width: 20px;
+  height: 20px;
+}
+
+.share-menu span {
+  letter-spacing: 3px;    
+}
+
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+  }
+  
+  .image {
+    width: 100%;
+    max-height: 240px;   
+  }
+  
+  .image img {
+    border-radius: 10px 10px 0 0;
+  }
+  
+  .share-menu {
+    position: static;  
+    bottom: auto;
+    right: auto;
+    width: 100%;            
+    justify-content: center; 
+    padding: 20px;
+    border-radius: 0 0 10px 10px;
+  }
+
+  .share-menu::after {
+    display: none;
+  }
+}
